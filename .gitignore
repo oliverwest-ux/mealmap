@@ -1,0 +1,10 @@
+__pycache__/
+.venv
+.DS_Store
+.env
+*.log
+.idea
+.vscode
+python-venv
+.eggs
+wandering
