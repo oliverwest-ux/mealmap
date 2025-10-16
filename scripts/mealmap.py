@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 import argparse
 from datetime import date
-from mealmap import Store, Meal, Plan, grocery_list
+from src.mealmap import Store, Meal, Plan, grocery_list
 
 parser = argparse.ArgumentParser(description="MealMap CLI")
 sub = parser.add_subparsers(dest="cmd")
