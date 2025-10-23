@@ -36,7 +36,8 @@ class Store:
         self._write(self.data)
 
     def list_meals(self):
-        return list(self.data["meals"].keys())
+        # Return sorted for predictable CLI/tests, case-insensitive
+        return sorted(self.data["meals"].keys(), key=lambda s: s.lower())
 
     def set_plan(self, plan: Plan):
         self.data["plans"][plan.week] = asdict(plan)
